@@ -300,8 +300,7 @@ If Jane later contests the answer, support can pull the trace_id and reconstruct
 
 ## Part 5 — Python Code Skeleton
 
-See `governance_llm.py` for a runnable skeleton implementing all six layers, the audit ledger, and the worked example. The code is heavily commented to map each function back to the layer it implements.
-
+See `governance_llm.py` 
 -----
 
 ## Part 6 — Key Design Insights
